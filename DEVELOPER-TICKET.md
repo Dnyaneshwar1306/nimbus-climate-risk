@@ -9,7 +9,7 @@
 3. **Setup:** compliance years, reduction %, plant baselines, credit price, penalty multiplier. Saved per company, not per browser.
 4. **Insights:** rule-based findings and a board narrative built from the same numbers.
 
-**Not in v1:** Ask Oren chat (prototype only, to test the idea with Meera), adaptation planning, scenario switching, Scope 2 and 3, expected-loss damage curves, clinker supply disruption, data collection.
+**Not in v1:** Ask Oren chat (prototype only, to test the idea with Meera), adaptation planning, scenario switching, Scope 2 and 3, expected-loss damage curves, clinker supply disruption, data collection. Later phases: [ROADMAP.md](ROADMAP.md).
 
 ## Inputs
 | Data | Source | Refresh |

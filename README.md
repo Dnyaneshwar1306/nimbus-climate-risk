@@ -7,7 +7,7 @@ A v1 climate-risk product for Meera Iyer, Head of Sustainability at Nimbus Cemen
 
 Nimbus Cement Ltd and its plant data are fictional, as provided in the brief. Estimates are labelled in the product.
 
-**Live:** _add the Vercel link here_ · **Ticket:** [DEVELOPER-TICKET.md](DEVELOPER-TICKET.md) · **Process note:** [PROCESS-NOTE.md](PROCESS-NOTE.md)
+**Live:** [nimbus-climate-risk-plum.vercel.app](https://nimbus-climate-risk-plum.vercel.app) · **Ticket:** [DEVELOPER-TICKET.md](DEVELOPER-TICKET.md) · **Process note:** [PROCESS-NOTE.md](PROCESS-NOTE.md)
 
 ## Run it
 ```bash

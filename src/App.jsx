@@ -167,9 +167,9 @@ export default function App() {
           )}
           {!askOpen && (
             <button type="button" ref={askTriggerRef} className="ask-trigger" onClick={() => setAskOpen(true)}
-              aria-expanded={false} aria-controls="ask-oren-drawer">
+              aria-expanded={false} aria-controls="ask-oren-drawer" aria-label="Ask Oren">
               <Sparkle size={13} white />
-              Ask Oren
+              <span className="ask-label">Ask Oren</span>
             </button>
           )}
           <div className="user-chip" title="Meera Iyer, Head of Sustainability">

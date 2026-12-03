@@ -1,4 +1,5 @@
 # Process note: Climate Risk v1 for Nimbus Cement
+**Live:** [nimbus-climate-risk-plum.vercel.app](https://nimbus-climate-risk-plum.vercel.app) · **Code:** [github.com/Dnyaneshwar1306/nimbus-climate-risk](https://github.com/Dnyaneshwar1306/nimbus-climate-risk)
 
 ## The problem I chose
 Meera has to give one answer to three audiences, so v1 puts both halves of climate risk in rupees on one page: what CCTS will cost in each compliance year, and how much of the gross block sits at plants facing high physical hazards by 2040. Everything else in the product exists to explain or adjust those two numbers.

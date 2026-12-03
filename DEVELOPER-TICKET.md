@@ -1,6 +1,7 @@
 # Ticket: Climate Risk v1 for Nimbus Cement
+**Live:** [nimbus-climate-risk-plum.vercel.app](https://nimbus-climate-risk-plum.vercel.app) · **Code:** [github.com/Dnyaneshwar1306/nimbus-climate-risk](https://github.com/Dnyaneshwar1306/nimbus-climate-risk)
 
-**User:** Meera Iyer, Head of Sustainability. **Job:** answer her board, auditor and investors: "What is our business exposure to climate events today and by 2040?" in rupees, plant by plant, with every estimate labelled. **Reference build:** the live prototype and its repo (`src/lib/calculations.js` holds every formula below).
+**User:** Meera Iyer, Head of Sustainability. **Job:** answer her board, auditor and investors: "What is our business exposure to climate events today and by 2040?" in rupees, plant by plant, with every estimate labelled. **Reference build:** `src/lib/calculations.js` holds every formula below.
 
 ## Build order
 1. **Calculation engine and data load** (CCTS and physical risk below), with unit tests against the fixture in Acceptance.

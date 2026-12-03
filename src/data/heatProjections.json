@@ -1,0 +1,114 @@
+{
+  "meta": {
+    "fetched": "2026-12-02",
+    "threshold": 42,
+    "today": "ERA5 observed, 2005-2024 average",
+    "future": "2031-2050 average, observed days shifted by modelled warming",
+    "scenario": "CMIP6 HighResMIP, close to RCP8.5 (high emissions)",
+    "models": [
+      "CMCC_CM2_VHR4",
+      "FGOALS_f3_H",
+      "HiRAM_SIT_HR",
+      "MRI_AGCM3_2_S",
+      "EC_Earth3P_HR",
+      "MPI_ESM1_2_XR",
+      "NICAM16_8S"
+    ],
+    "sources": [
+      "Open-Meteo Historical Weather API (ERA5)",
+      "Open-Meteo Climate API (CMIP6 HighResMIP)"
+    ]
+  },
+  "plants": {
+    "P01": {
+      "currentDaysAbove42": 10.6,
+      "futureDaysAbove42": 17.7,
+      "modelRange": [
+        11.3,
+        23.2
+      ],
+      "warmingC": 0.6,
+      "hottestMonthMaxC": 40.4
+    },
+    "P02": {
+      "currentDaysAbove42": 13.9,
+      "futureDaysAbove42": 23.3,
+      "modelRange": [
+        17.3,
+        30.5
+      ],
+      "warmingC": 0.5,
+      "hottestMonthMaxC": 40.3
+    },
+    "P03": {
+      "currentDaysAbove42": 23.6,
+      "futureDaysAbove42": 32.1,
+      "modelRange": [
+        12.2,
+        41
+      ],
+      "warmingC": 0.6,
+      "hottestMonthMaxC": 41.7
+    },
+    "P04": {
+      "currentDaysAbove42": 3.8,
+      "futureDaysAbove42": 9.7,
+      "modelRange": [
+        4.7,
+        14.6
+      ],
+      "warmingC": 0.5,
+      "hottestMonthMaxC": 39.4
+    },
+    "P05": {
+      "currentDaysAbove42": 0.6,
+      "futureDaysAbove42": 2.6,
+      "modelRange": [
+        0.8,
+        6.6
+      ],
+      "warmingC": 0.6,
+      "hottestMonthMaxC": 37.9
+    },
+    "P06": {
+      "currentDaysAbove42": 17.1,
+      "futureDaysAbove42": 22.8,
+      "modelRange": [
+        12,
+        35.5
+      ],
+      "warmingC": 0.5,
+      "hottestMonthMaxC": 40.9
+    },
+    "P07": {
+      "currentDaysAbove42": 0.5,
+      "futureDaysAbove42": 0.8,
+      "modelRange": [
+        0.7,
+        1
+      ],
+      "warmingC": 0.7,
+      "hottestMonthMaxC": 36
+    },
+    "P08": {
+      "currentDaysAbove42": 0,
+      "futureDaysAbove42": 0,
+      "modelRange": [
+        0,
+        0
+      ],
+      "warmingC": 0.5,
+      "hottestMonthMaxC": 33.8
+    },
+    "P09": {
+      "currentDaysAbove42": 3.2,
+      "futureDaysAbove42": 4.9,
+      "modelRange": [
+        2.6,
+        9.2
+      ],
+      "warmingC": 0.5,
+      "hottestMonthMaxC": 37
+    }
+  }
+}
